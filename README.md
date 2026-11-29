@@ -1,1 +1,1 @@
-This change was made from the cloned repository.
+A Python project for learning Git - Updated on conflict-demo branch.
