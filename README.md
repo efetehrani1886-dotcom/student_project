@@ -1,1 +1,1 @@
-A Python project for learning Git - Updated on conflict-demo branch.
+A Python project for learning Git - Updated on main branch.
